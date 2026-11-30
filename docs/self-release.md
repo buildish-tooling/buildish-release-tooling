@@ -43,16 +43,16 @@ GitHub Release.
 
 | File | Role |
 | --- | --- |
-| [`release-config.yaml`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/buildish-release-tooling/release-config.yaml) | Production candidate and promotion policy, artifacts, signing, and publication targets |
-| [`release-notes/`](https://github.com/buildish-tooling/buildish-release-tooling/tree/main/buildish-release-tooling/release-notes) | Reviewed version-specific Markdown fragments bound into candidate and final release state |
-| [`release-testpypi-config.yaml`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/buildish-release-tooling/release-testpypi-config.yaml) | Direct-lifecycle state used by the TestPyPI rehearsal |
-| [`release-testpypi.yml`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/.github/workflows/release-testpypi.yml) | Build, publish, recover, and verify an exact version on TestPyPI |
-| [`release-candidate.yml`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/.github/workflows/release-candidate.yml) | Build and sign reproducible distributions, then publish a retained GitHub candidate |
-| [`release-verify-candidate.yml`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/.github/workflows/release-verify-candidate.yml) | Independently verify a named candidate and manifest digest |
-| [`release-promote.yml`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/.github/workflows/release-promote.yml) | Promote one exact candidate to the final GitHub Release and PyPI |
+| {{< buildish-component-link kind="source-file" path="buildish-release-tooling/release-config.yaml" label="release-config.yaml" code="true" >}} | Production candidate and promotion policy, artifacts, signing, and publication targets |
+| {{< buildish-component-link kind="source-file" path="buildish-release-tooling/release-notes" label="release-notes/" code="true" >}} | Reviewed version-specific Markdown fragments bound into candidate and final release state |
+| {{< buildish-component-link kind="source-file" path="buildish-release-tooling/release-testpypi-config.yaml" label="release-testpypi-config.yaml" code="true" >}} | Direct-lifecycle state used by the TestPyPI rehearsal |
+| {{< buildish-component-link kind="source-file" path=".github/workflows/release-testpypi.yml" label="release-testpypi.yml" code="true" >}} | Build, publish, recover, and verify an exact version on TestPyPI |
+| {{< buildish-component-link kind="source-file" path=".github/workflows/release-candidate.yml" label="release-candidate.yml" code="true" >}} | Build and sign reproducible distributions, then publish a retained GitHub candidate |
+| {{< buildish-component-link kind="source-file" path=".github/workflows/release-verify-candidate.yml" label="release-verify-candidate.yml" code="true" >}} | Independently verify a named candidate and manifest digest |
+| {{< buildish-component-link kind="source-file" path=".github/workflows/release-promote.yml" label="release-promote.yml" code="true" >}} | Promote one exact candidate to the final GitHub Release and PyPI |
 
 The generic direct GitHub workflow is a
-[`harness fixture`](https://github.com/buildish-tooling/buildish-release-tooling/blob/main/buildish-release-tooling/harness/workflows/release-direct.yml),
+{{< buildish-component-link kind="source-file" path="buildish-release-tooling/harness/workflows/release-direct.yml" label="harness fixture" code="true" >}},
 not a live self-release entry point.
 
 The production configuration requires
