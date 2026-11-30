@@ -18,8 +18,16 @@ limitations under the License.
 
 ## Supported Versions
 
-Security reports affecting published Release Tooling versions or current development branches are
-welcome. Include the affected package version or exact Git revision when reporting an issue.
+Only the latest final Release Tooling release is supported; earlier releases,
+release lines and release candidates receive no backported fixes. Before 1.0, a
+fix may require upgrading to a new minor version that includes breaking changes.
+The project-wide support and disclosure policy is on the Buildish
+[Security page](https://buildish.org/community/security/).
+
+Security reports affecting published Release Tooling releases or current
+development branches are welcome, including reports against older releases.
+Include the affected package version or the exact Git revision so maintainers
+can check whether the latest release is affected.
 
 ## Reporting a Vulnerability
 
